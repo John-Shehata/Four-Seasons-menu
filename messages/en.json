@@ -44,5 +44,76 @@
     "title": "Page not found",
     "text": "This page does not exist or was moved. Check the link, or go back to the orders.",
     "action": "Go to orders"
+  },
+  "uiKit": {
+    "title": "UI kit",
+    "subtitle": "Every shared component in all its states. Development only.",
+    "buttons": {
+      "title": "Buttons",
+      "primary": "Primary",
+      "outline": "Outline",
+      "ghost": "Ghost",
+      "danger": "Danger",
+      "small": "Small",
+      "withIcon": "With icon",
+      "loading": "Loading",
+      "disabled": "Disabled",
+      "link": "Link",
+      "edit": "Edit"
+    },
+    "status": {
+      "title": "Status",
+      "neutral": "Neutral",
+      "info": "Info",
+      "success": "Success",
+      "warning": "Warning",
+      "danger": "Danger"
+    },
+    "containers": {
+      "title": "Card and empty state",
+      "cardText": "A white surface with a thin border.",
+      "emptyTitle": "Nothing here yet",
+      "emptyText": "What will appear here, or what to do next.",
+      "emptyAction": "Add"
+    },
+    "fields": {
+      "title": "Form fields",
+      "name": "Name",
+      "namePlaceholder": "Type a name",
+      "nameHint": "Guests see this name.",
+      "nameError": "With an error",
+      "price": "Number",
+      "notes": "Long text",
+      "section": "Select",
+      "sectionPlaceholder": "Choose one",
+      "sectionError": "Select with an error",
+      "optionOne": "First option",
+      "optionTwo": "Second option",
+      "optionThree": "Third option",
+      "visible": "Switch",
+      "visibleHint": "On or off, with a hint.",
+      "disabled": "Disabled field",
+      "disabledSelect": "Disabled select",
+      "disabledSwitch": "Disabled switch",
+      "save": "Save",
+      "saving": "Saving…"
+    },
+    "overlays": {
+      "title": "Dialogs and messages",
+      "openModal": "Open dialog",
+      "modalTitle": "Dialog title",
+      "modalText": "Escape, the close button and a click outside all close it.",
+      "openConfirm": "Open confirmation",
+      "confirmTitle": "Delete this item?",
+      "confirmText": "It is removed for good. This is a preview, so nothing is deleted.",
+      "confirmLabel": "Delete item",
+      "showSuccess": "Success message",
+      "showError": "Error message",
+      "success": "This is a success message.",
+      "error": "This is an error message."
+    },
+    "brand": {
+      "title": "Logo and language"
+    }
   }
 }

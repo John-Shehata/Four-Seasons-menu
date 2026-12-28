@@ -44,5 +44,76 @@
     "title": "الصفحة غير موجودة",
     "text": "هذه الصفحة غير موجودة أو تم نقلها. تأكد من الرابط، أو عُد إلى الطلبات.",
     "action": "الذهاب إلى الطلبات"
+  },
+  "uiKit": {
+    "title": "مكونات الواجهة",
+    "subtitle": "كل المكونات المشتركة بجميع حالاتها. للتطوير فقط.",
+    "buttons": {
+      "title": "الأزرار",
+      "primary": "أساسي",
+      "outline": "محدد",
+      "ghost": "شفاف",
+      "danger": "خطر",
+      "small": "صغير",
+      "withIcon": "مع أيقونة",
+      "loading": "قيد التحميل",
+      "disabled": "معطل",
+      "link": "رابط",
+      "edit": "تعديل"
+    },
+    "status": {
+      "title": "الحالات",
+      "neutral": "محايد",
+      "info": "معلومة",
+      "success": "ناجح",
+      "warning": "تنبيه",
+      "danger": "خطر"
+    },
+    "containers": {
+      "title": "البطاقة والحالة الفارغة",
+      "cardText": "سطح أبيض بإطار رفيع.",
+      "emptyTitle": "لا يوجد شيء بعد",
+      "emptyText": "ما سيظهر هنا، أو الخطوة التالية.",
+      "emptyAction": "إضافة"
+    },
+    "fields": {
+      "title": "حقول النماذج",
+      "name": "الاسم",
+      "namePlaceholder": "اكتب اسماً",
+      "nameHint": "يظهر هذا الاسم للضيوف.",
+      "nameError": "مع خطأ",
+      "price": "رقم",
+      "notes": "نص طويل",
+      "section": "قائمة اختيار",
+      "sectionPlaceholder": "اختر واحداً",
+      "sectionError": "قائمة مع خطأ",
+      "optionOne": "الخيار الأول",
+      "optionTwo": "الخيار الثاني",
+      "optionThree": "الخيار الثالث",
+      "visible": "مفتاح",
+      "visibleHint": "تشغيل أو إيقاف، مع توضيح.",
+      "disabled": "حقل معطل",
+      "disabledSelect": "قائمة معطلة",
+      "disabledSwitch": "مفتاح معطل",
+      "save": "حفظ",
+      "saving": "جارٍ الحفظ…"
+    },
+    "overlays": {
+      "title": "النوافذ والرسائل",
+      "openModal": "فتح نافذة",
+      "modalTitle": "عنوان النافذة",
+      "modalText": "تُغلق بمفتاح Escape أو زر الإغلاق أو الضغط خارجها.",
+      "openConfirm": "فتح تأكيد",
+      "confirmTitle": "هل تريد حذف هذا العنصر؟",
+      "confirmText": "سيُحذف نهائياً. هذه معاينة، لذلك لن يُحذف شيء.",
+      "confirmLabel": "حذف العنصر",
+      "showSuccess": "رسالة نجاح",
+      "showError": "رسالة خطأ",
+      "success": "هذه رسالة نجاح.",
+      "error": "هذه رسالة خطأ."
+    },
+    "brand": {
+      "title": "الشعار واللغة"
+    }
   }
 }

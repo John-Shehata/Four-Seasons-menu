@@ -27,10 +27,7 @@ export function LanguageSwitcher() {
 
   return (
     <Menu>
-      <MenuButton
-        disabled={isPending}
-        className={buttonClasses({ variant: "ghost", className: "px-3 font-sans text-small font-medium normal-case tracking-normal" })}
-      >
+      <MenuButton disabled={isPending} className={buttonClasses({ variant: "ghost", className: "px-3" })}>
         <FiGlobe aria-hidden="true" className="size-icon" />
         <span className="sr-only">{t("changeLanguage")}</span>
         {LOCALES[current].label}
