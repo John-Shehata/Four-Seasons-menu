@@ -1,26 +1,170 @@
-@import "tailwindcss";
+/* Classes are read from app/ only, so examples in the .md files never end up in the CSS. */
+@import "tailwindcss" source("./");
+
+/*
+ * Design tokens. The only file where a color or a size is written as a raw value.
+ * 1. Palette: raw colors. Rebranding means editing this block only.
+ * 2. Theme:   semantic names, which Tailwind turns into classes (bg-surface, text-ink, h-control ...).
+ * Tailwind's own palette and scales are switched off (`initial`), so bg-red-500 or text-lg do nothing.
+ */
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --palette-black: #111111;
+  --palette-white: #ffffff;
+  --palette-stone-50: #f7f6f4;
+  --palette-stone-100: #efede9;
+  --palette-stone-200: #dddad5;
+  --palette-stone-300: #b5b0a9;
+  --palette-stone-500: #8c8780;
+  --palette-stone-600: #6b6762;
+  --palette-stone-700: #57534e;
+  --palette-stone-900: #2b2927;
+
+  --palette-green-50: #e8f0eb;
+  --palette-green-700: #2b6248;
+  --palette-amber-50: #f8f0df;
+  --palette-amber-700: #7d5200;
+  --palette-red-50: #f8e9e8;
+  --palette-red-700: #9b2226;
+  --palette-blue-50: #e7eef4;
+  --palette-blue-700: #2a5678;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@theme {
+  /* ── Colors ─────────────────────────────────────────── */
+  --color-*: initial;
+  --color-surface: var(--palette-white);
+  --color-surface-alt: var(--palette-stone-50);
+  --color-surface-sunken: var(--palette-stone-100);
+  --color-surface-inverse: var(--palette-black);
+
+  --color-ink: var(--palette-black);
+  --color-ink-muted: var(--palette-stone-700);
+  --color-ink-subtle: var(--palette-stone-600);
+  --color-ink-inverse: var(--palette-white);
+  --color-ink-inverse-muted: var(--palette-stone-300);
+
+  --color-edge: var(--palette-stone-200);
+  --color-edge-control: var(--palette-stone-500);
+  --color-edge-strong: var(--palette-black);
+
+  --color-primary: var(--palette-black);
+  --color-primary-hover: var(--palette-stone-900);
+  --color-focus: var(--palette-black);
+
+  --color-success: var(--palette-green-700);
+  --color-success-soft: var(--palette-green-50);
+  --color-warning: var(--palette-amber-700);
+  --color-warning-soft: var(--palette-amber-50);
+  --color-danger: var(--palette-red-700);
+  --color-danger-soft: var(--palette-red-50);
+  --color-info: var(--palette-blue-700);
+  --color-info-soft: var(--palette-blue-50);
+
+  /* ── Type ───────────────────────────────────────────── */
+  --font-*: initial;
+  --font-sans: var(--font-latin-sans), var(--font-arabic-sans), system-ui, sans-serif;
+  --font-heading: var(--font-latin-serif), var(--font-arabic-serif), Georgia, serif;
+  --font-brand: var(--font-latin-serif), Georgia, serif;
+
+  --text-*: initial;
+  --text-display: clamp(2rem, 1.6rem + 1.6vw, 2.75rem);
+  --text-display--line-height: var(--leading-heading);
+  --text-title: clamp(1.625rem, 1.45rem + 0.7vw, 2rem);
+  --text-title--line-height: var(--leading-heading);
+  --text-heading: 1.25rem;
+  --text-heading--line-height: var(--leading-heading);
+  --text-body: 0.9375rem;
+  --text-body--line-height: var(--leading-body);
+  --text-small: 0.8125rem;
+  --text-small--line-height: var(--leading-body);
+  --text-label: 0.75rem;
+  --text-label--line-height: var(--leading-body);
+
+  --leading-*: initial;
+  --leading-heading: 1.2;
+  --leading-body: 1.6;
+
+  --tracking-*: initial;
+  --tracking-label: 0.14em;
+  --tracking-heading: 0.01em;
+
+  /* ── Shape ──────────────────────────────────────────── */
+  --radius-*: initial;
+  --radius-control: 0;
+  --radius-card: 0;
+  --shadow-*: initial;
+  --shadow-overlay: 0 1.5rem 3rem -1rem rgb(17 17 17 / 0.25);
+
+  /* ── Sizes: `--spacing` drives every p-*, m-*, gap-*, w-*, h-* ── */
+  --spacing: 0.25rem;
+  --spacing-control: 2.75rem;
+  --spacing-control-sm: 2.25rem;
+  --spacing-icon: 1.125rem;
+  --spacing-sidebar: 16rem;
+  --spacing-topbar: 4rem;
+  --spacing-gutter: clamp(1rem, 0.6rem + 1.8vw, 2.5rem);
+
+  --container-*: initial;
+  --container-shell: 90rem;
+  --container-form: 40rem;
+  --container-modal: 32rem;
+  --container-prose: 65ch;
+
+  /* ── Layers and motion ──────────────────────────────── */
+  --z-index-topbar: 30;
+  --z-index-sidebar: 40;
+  --z-index-overlay: 50;
+
+  --ease-*: initial;
+  --ease-brand: cubic-bezier(0.16, 1, 0.3, 1);
+  --default-transition-duration: 200ms;
+  --default-transition-timing-function: var(--ease-brand);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Arabic letters connect, so spacing between them breaks words. They also need more height and a slightly larger label. */
+:root:lang(ar) {
+  --font-sans: var(--font-arabic-sans), var(--font-latin-sans), system-ui, sans-serif;
+  --font-heading: var(--font-arabic-serif), var(--font-latin-serif), Georgia, serif;
+  --tracking-label: 0;
+  --tracking-heading: 0;
+  --leading-heading: 1.45;
+  --leading-body: 1.8;
+  --text-label: 0.8125rem;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+
+  body {
+    @apply bg-surface font-sans text-body text-ink antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-heading tracking-heading lining-nums;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-focus;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  /* Small spaced label: table headers, nav items, button text. */
+  .label-caps {
+    @apply text-label font-semibold uppercase tracking-label;
+  }
 }
