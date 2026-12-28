@@ -7,6 +7,8 @@ import { LOCALE_CODES, LOCALES } from "@/i18n/locales";
 import { resolveLocale, type LocaleParams } from "@/i18n/params";
 import { BRAND } from "@/lib/brand";
 import { cn } from "@/lib/utils";
+import { AppToaster } from "./components/AppToaster";
+import Providers from "./providers/providers";
 
 const latinSans = Inter({ subsets: ["latin"], variable: "--font-latin-sans", adjustFontFallback: false });
 const latinSerif = Cormorant_Garamond({
@@ -45,7 +47,12 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
       className={cn(latinSans.variable, latinSerif.variable, arabicSans.variable, arabicSerif.variable)}
     >
       <body>
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <NextIntlClientProvider>
+          <Providers>
+            {children}
+            <AppToaster />
+          </Providers>
+        </NextIntlClientProvider>
       </body>
     </html>
   );
