@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
-    "check": "npm run typecheck && npm run lint"
+    "check": "npm run typecheck && npm run lint && npm run check:rules",
+    "check:rules": "node scripts/check-rules.mjs"
   },
   "dependencies": {
     "@headlessui/react": "^2.2.10",
