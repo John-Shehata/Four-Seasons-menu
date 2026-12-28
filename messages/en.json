@@ -1,0 +1,48 @@
+{
+  "common": {
+    "cancel": "Cancel",
+    "close": "Close",
+    "changeLanguage": "Change language"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "open": "Open navigation",
+    "close": "Close navigation",
+    "orders": "Orders",
+    "menu": "Menu",
+    "sections": "Sections",
+    "umbrellas": "Umbrellas"
+  },
+  "orders": {
+    "title": "Orders",
+    "subtitle": "Follow incoming orders and print them.",
+    "emptyTitle": "No orders yet",
+    "emptyText": "Guest orders will appear here, newest first, with the umbrella number and the drinks."
+  },
+  "menu": {
+    "title": "Menu",
+    "subtitle": "The drinks guests can order.",
+    "emptyTitle": "No drinks yet",
+    "emptyText": "Drinks will appear here with their photo, price and section. You will be able to edit each one, and show or hide it."
+  },
+  "sections": {
+    "title": "Sections",
+    "subtitle": "The groups that organize the menu.",
+    "emptyTitle": "No sections yet",
+    "emptyText": "Menu sections, such as hot drinks and juices, will appear here in the order guests see them."
+  },
+  "umbrellas": {
+    "title": "Umbrellas",
+    "subtitle": "Each umbrella has its own QR code.",
+    "emptyTitle": "No umbrellas yet",
+    "emptyText": "Umbrellas will appear here, each with its number and a QR code to print."
+  },
+  "validation": {
+    "required": "This field is required."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page does not exist or was moved. Check the link, or go back to the orders.",
+    "action": "Go to orders"
+  }
+}
